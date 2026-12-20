@@ -7800,7 +7800,7 @@
           if (this.pointer.moved) {
             const sens = e.pointerType === 'touch' ? 0.0054 : 0.0042;
             this.lookYaw = wrapAngle(this.lookYaw - dx * sens);
-            this.lookPitch = clamp(this.lookPitch - dy * sens, PITCH_MIN, PITCH_MAX);
+            this.lookPitch = clamp(this.lookPitch + dy * sens, PITCH_MIN, PITCH_MAX);
           }
           this.pointer.lastX = e.clientX;
           this.pointer.lastY = e.clientY;
